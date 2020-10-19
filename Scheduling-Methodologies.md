@@ -1,7 +1,7 @@
-FIFO
+**FIFO**
 
 
 
 
 
-SJF
+**SJF**
