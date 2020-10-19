@@ -4,4 +4,4 @@ Group: Daniel Kantor & Derek Levine
 
 [Results](https://github.com/danielbkantor/OSProject1/wiki/Results)
 
-[Simulator Explanation](https://github.com/danielbkantor/OSProject1/wiki/Simulator-Explanaition)
+[Simulator Explanation](https://github.com/danielbkantor/OSProject1/wiki/Simulator-Explanation)
