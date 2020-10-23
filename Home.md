@@ -12,5 +12,9 @@ This project is attempting to create a simulation of a CPU scheduler. It assigns
 * The average wait time
 * The list of processes in the order they were processed, for each process we will keep track of 
 
+***
 
 
+
+
+dsfds
