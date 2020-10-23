@@ -3,6 +3,7 @@
 The first scheduling methodology that we have chosen to implement is FIFO which stands for First-in, First-out. This scheduling methodology gives the higher priority to the process that shows up in the system first, if all of the processes show up at the same time then the first one can be picked at random. The process with the highest priority is then placed on the ready queue for the CPU to execute. Like SJF FIFO is also non-preemptive which means that once the process is placed on the ready queue it runs until it is completed or put into waiting.
 
 **Justification**
+
 We chose to implement FIFO as we wanted to see what a baseline would be for comparing our different scheduling methodologies. FIFO is definitely one of the more simplistic methodologies and we think that it would be interesting to see just how much things like the total turnaround time will change and in what situations each methodology might have the advantage over the other
 
 **SJF**
