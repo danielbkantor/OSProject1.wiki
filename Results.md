@@ -8,6 +8,14 @@ Average Turnaround Time:
 
 Average Wait Time:
 
+Process Ordering:
+
+Individual Process Stats:
+* Service Time
+* Memory Requirements
+
+Seed Value:
+
 
 **SJF**
 
@@ -16,6 +24,15 @@ Total Turnaround Time:
 Average Turnaround Time:
 
 Average Wait Time:
+
+Process Ordering:
+
+Individual Process Stats:
+* Service Time
+* Memory Requirements
+
+Seed Value:
+
 
 Scenario 2
 ---
@@ -27,12 +44,30 @@ Average Turnaround Time:
 
 Average Wait Time:
 
+Process Ordering:
+
+Individual Process Stats:
+* Service Time
+* Memory Requirements
+
+Seed Value:
+
+
 **SJF**
 
 Total Turnaround Time:
 
 Average Turnaround Time:
 
+Average Wait Time:
+
+Process Ordering:
+
+Individual Process Stats:
+* Service Time
+* Memory Requirements
+
+Seed Value:
 
 Scenario 3
 ---
@@ -44,7 +79,13 @@ Average Turnaround Time:
 
 Average Wait Time:
 
-Average Wait Time:
+Process Ordering:
+
+Individual Process Stats:
+* Service Time
+* Memory Requirements
+
+Seed Value:
 
 **SJF**
 
@@ -53,6 +94,14 @@ Total Turnaround Time:
 Average Turnaround Time:
 
 Average Wait Time:
+
+Process Ordering:
+
+Individual Process Stats:
+* Service Time
+* Memory Requirements
+
+Seed Value:
 
 Scenario 4
 ---
@@ -64,6 +113,13 @@ Average Turnaround Time:
 
 Average Wait Time:
 
+Process Ordering:
+
+Individual Process Stats:
+* Service Time
+* Memory Requirements
+
+Seed Value:
 
 **SJF**
 
@@ -72,3 +128,11 @@ Total Turnaround Time:
 Average Turnaround Time:
 
 Average Wait Time:
+
+Process Ordering:
+
+Individual Process Stats:
+* Service Time
+* Memory Requirements
+
+Seed Value:
