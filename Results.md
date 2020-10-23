@@ -6,12 +6,16 @@ Total Turnaround Time:
 
 Average Turnaround Time:
 
+Average Wait Time:
+
 
 **SJF**
 
 Total Turnaround Time:
 
 Average Turnaround Time:
+
+Average Wait Time:
 
 Scenario 2
 ---
@@ -21,6 +25,7 @@ Total Turnaround Time:
 
 Average Turnaround Time:
 
+Average Wait Time:
 
 **SJF**
 
@@ -37,13 +42,17 @@ Total Turnaround Time:
 
 Average Turnaround Time:
 
+Average Wait Time:
+
+Average Wait Time:
+
 **SJF**
 
 Total Turnaround Time:
 
 Average Turnaround Time:
 
-
+Average Wait Time:
 
 Scenario 4
 ---
@@ -53,6 +62,7 @@ Total Turnaround Time:
 
 Average Turnaround Time:
 
+Average Wait Time:
 
 
 **SJF**
@@ -61,3 +71,4 @@ Total Turnaround Time:
 
 Average Turnaround Time:
 
+Average Wait Time:
