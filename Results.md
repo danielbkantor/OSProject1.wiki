@@ -2,11 +2,11 @@ Scenario 1
 ---
 **FIFO**
 
-Total Turnaround Time: 4,972,388,539,287 cycles
+Total Turnaround Time: 4,962,491,643,393 cycles
 
-Average Turnaround Time:
+Average Turnaround Time: 
 
-Average Wait Time:
+Average Wait Time: 
 
 Process Ordering:
 
@@ -14,24 +14,24 @@ Individual Process Stats:
 * Service Time
 * Memory Requirements
 
-Seed Value:
+Seed Value: 1
 
 
 **SJF**
 
-Total Turnaround Time: 4,857,638,539,287 cycles
+Total Turnaround Time: 4,883,973,080,727 cycles
 
-Average Turnaround Time:
+Average Turnaround Time: 1,854,588,129,908
 
-Average Wait Time:
+Average Wait Time: 1,376,128,416,426 cycles
 
-Process Ordering:
+Process Ordering: 28,20,31,6,14,1,32,29,18,30,38,11,9,13,3,8,2,12,4,10,23,22,17,27,37,5,40,24,39,15,36,35,7,16,26,25,21,19,33,34
 
 Individual Process Stats:
 * Service Time
 * Memory Requirements
 
-Seed Value:
+Seed Value: 1
 
 
 Scenario 2
