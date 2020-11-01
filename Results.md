@@ -19,7 +19,7 @@ Seed Value:
 
 **SJF**
 
-Total Turnaround Time:
+Total Turnaround Time: 4,860,638,539,287
 
 Average Turnaround Time:
 
