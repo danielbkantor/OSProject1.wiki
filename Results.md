@@ -2,7 +2,7 @@ Scenario 1
 ---
 **FIFO**
 
-Total Turnaround Time: 714546128726 cycles
+Total Turnaround Time: 4,975,388,539,287 cycles
 
 Average Turnaround Time:
 
@@ -107,9 +107,9 @@ Scenario 4
 ---
 **FIFO**
 
-Total Turnaround Time:
+Total Turnaround Time: 4,975,388,539,287 cycles
 
-Average Turnaround Time:
+Average Turnaround Time: 
 
 Average Wait Time:
 
