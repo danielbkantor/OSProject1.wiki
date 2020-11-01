@@ -4,18 +4,20 @@ Scenario 1
 
 Total Turnaround Time: 4,962,491,643,393 cycles
 
-Average Turnaround Time: 
+Average Turnaround Time: 2,429,409,088,634 cycles
 
-Average Wait Time: 
+Average Wait Time: 1,950,949,375,152 cycles
 
-Process Ordering:
+![FIFOScenario1](https://user-images.githubusercontent.com/9440176/97818252-8304a780-1c6f-11eb-95ac-b843d98e6635.png)
+
+
+
 
 Individual Process Stats:
 * Service Time
 * Memory Requirements
 
 Seed Value: 1
-
 
 **SJF**
 
