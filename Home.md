@@ -19,11 +19,8 @@ This project is attempting to create a simulation of a CPU scheduler. It assigns
 each scenario. These scenarios are:
 
 * Scenario 1 - All four processors have an identical speed of 3GHz and identical memory capacities of 8GB
-
 * Scenario 2 - All four processors have identical speeds of 3GHz. However, they have varying memory capacities with processor 1 and processor 2 having 2GB available, processor 3 with 4GB available and processor 4 with 8GB.
-
 * Scenario 3 - All four processors will have different speeds. Processor 1 and processor 2 have speeds of 2GHz, processor 3 has a speed of 3GHz, and processor 4 has a speed of 4GHz. These processors will all have the same memory capacities at 8GB.
-
 * Scenario 4 - All four processors will have the same speed of 3GHz and memory capacities of 8GB. However, the system will only be able to handle the first process, not allowing you to inspect the entire set of processes. You must schedule the processes in the order they arrive. 
 
 The user will be able to choose which scenario they wish to run and within that they will choose to run through one of two different scheduling methodologies that we have implemented, our chosen ones are First In First Out (FIFO) and Shortest Job First (SJF). We will keep track of several data points for each scenario and they will be output at the end of scenario execution. These data point are:
