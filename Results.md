@@ -2,7 +2,7 @@ Scenario 1
 ---
 **FIFO**
 
-Total Turnaround Time: 4,975,388,539,287 cycles
+Total Turnaround Time: 4,972,388,539,287 cycles
 
 Average Turnaround Time:
 
@@ -19,7 +19,7 @@ Seed Value:
 
 **SJF**
 
-Total Turnaround Time: 4,860,638,539,287 cycles
+Total Turnaround Time: 4,857,638,539,287 cycles
 
 Average Turnaround Time:
 
@@ -107,7 +107,7 @@ Scenario 4
 ---
 **FIFO**
 
-Total Turnaround Time: 4,975,388,539,287 cycles
+Total Turnaround Time: 4,972,388,539,287 cycles
 
 Average Turnaround Time: 
 
