@@ -8,6 +8,44 @@ These two .cpp files are very similar in functionality, with the only major diff
 
 **struct.h**
 ---
+This is where all the structs used in this project are defined. Structs are a way of storing multiple variables in a single block of memory. We use structs in order to store in 3 different situations throughout our project
+
+The first struct we use is called data, which looks like this: 
+````
+struct data{ 
+    data(long sp, long r, int p) : speed(sp), remainingServiceTime(r), processID(p){}
+    long speed;
+    long remainingServiceTime;
+    long processID;
+};
+````
+We use this struct to store the speed that the process is executing on its assigned processor, how much service time the process has left after it has gone through its cycles to allow another process to run on another processor, and the process ID of the process. The values in this struct are received by our processor classes and is returned back to the scheduling class to be called again until the process finishes.
+
+The second struct we use is called node, which looks like this: 
+````
+struct node{
+    node(long s, int m, int i) : serviceTime(s), memorySize(m), processID(i){}
+    long serviceTime;
+    int memorySize;
+    int processID;
+};
+````
+
+This struct is used to store in the queue that we use for the FIFO scheduling algorithm. It stores the service time that was generated, the amount of memory the process requires, and the process ID of the process. We store the nodes in the queue created when the process is created. We can access each value in the struct by either looking at the one stored at the front of the queue or other we can look at other structs values by popping the first node off of the queue, making another node the first in the queue.
+
+Lastly, the third struct we use is called priorityNode, which like this:
+````
+struct priorityNode{
+    priorityNode(long s, int m, int i) : serviceTime(s), memorySize(m), processID(i){}
+    long serviceTime;
+    int memorySize;
+    int processID;
+
+    bool operator<(const priorityNode& compare) const{
+        return serviceTime > compare.serviceTime;
+    }
+};
+````
 
 **processor(1,2,3,4).cpp**
 ---
