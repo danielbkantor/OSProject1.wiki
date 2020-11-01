@@ -2,7 +2,7 @@ Scenario 1
 ---
 **FIFO**
 
-Total Turnaround Time:
+Total Turnaround Time: 714546128726
 
 Average Turnaround Time:
 
