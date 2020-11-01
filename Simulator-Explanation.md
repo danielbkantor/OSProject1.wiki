@@ -46,6 +46,9 @@ struct priorityNode{
     }
 };
 ````
+This struct is used to be in stored in the priority queue that we use for the SJF scheduling algorithm. It stores the randomly generated service times and memory sizes of the processes as well as the process ID's. There is also a bool operator pat of the struct that 
+
+
 
 **processor(1,2,3,4).cpp**
 ---
