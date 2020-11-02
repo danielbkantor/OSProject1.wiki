@@ -6,11 +6,45 @@ This is the file that is responsible for setting up the menus for users to choos
 ---
 These two .cpp files are very similar in functionality, with the only major difference being that FIFO.cpp uses queues to schedule its processes on the processors while SJF.cpp uses a priority queue to schedule its processes. A priority queue is used for SJF in order to order the processes from smallest to largest service times. 
 
-Both files begin with a while loop checking of any of our three queues are empty. If they are not empty the program will proceed. They then check if all of the processors are full running a process. If they are then those processes continue running until one of them finishes. Once one of these processes finishes it will signal that is done and open that processor up for use. All other processes will halt execution and the program will go on to putting a new process on that open processor. This is done by checking which processor is flagged as open. Especially for scenario 2, once a processor is found to be open it will check if its memory constraints are able to put the process on the processor of if the process is too large. If the process is too large it will either be put on the 4GB queue or the 8GB queue to be run on the processor that fits its memory constraint. If the process is found to be the correct size all of its data will be put into variables that are put into a function call to load the process on that processor. It will also send a signal that the process is now full. For scenario 2 processors 3 & 4 draw processes from two queues. If there is a process waiting in either its 4GB queue for processor 3 or 8GB queue for processor 4, it will first draw processes from that processor before attempting to draw a process from the process queue. 
+Both files begin with a while loop checking of any of our three queues are empty. If they are not empty the program will proceed. They then check if all of the processors are full and running a process. If all processors are full then the processes on them continue running until one of them finishes. Once one of these processes finishes it will signal that is done and open that processor up for use. All other processes will halt execution and the program will go on to putting a new process on that open processor. This is done by checking which processor is flagged as open. Especially for scenario 2, once a processor is found to be open it will check if its memory constraints are able to put the process on the processor of if the process is too large. If the process is too large it will either be put on the 4GB queue or the 8GB queue to be run on the processor that fits its memory constraint. If the process is found to be the correct size all of its data will be put into variables that are put into a function call to load the process on that processor. It will also send a signal that the process is now full. For scenario 2 processors 3 & 4 draw processes from two queues. If there is a process waiting in either its 4GB queue for processor 3 or 8GB queue for processor 4, it will first draw processes from that processor before attempting to draw a process from the process queue. 
 
 Once all the queues are empty there is still a possibility that there are processes remaining that haven't finished executing yet. So at the bottom of each file we have a while loop, checking the remaining service time of each process on the processor and those processes will run until completion when at that point they will flag that they are completed. 
 
 Once all processes are completed, all the processes have been scheduled and completed and the program will output the results of that algorithm.
+
+An example of the situation described above for how processes are determined if they can run of a given processor is shown here.
+````
+else if(processorFull1 == false){
+    node temp = processes.front();
+    int processMemorySize = temp.memorySize;
+    if(processMemorySize <= memory1){
+        long processServiceTime = temp.serviceTime;
+        int ID = temp.processID;
+        IDNumber.push(ID);
+        outputServiceTime.push(processServiceTime);
+        outMem.push(processMemorySize);
+        waitTime.push(totalTurnaround);
+        long totalTime = totalTurnaround + processServiceTime;
+        outTotalTime.push(totalTime);
+        processes.pop();
+        processorFull1 = true;
+        if(temp.serviceTime != 0){
+            temp1 = processor1(0, processServiceTime, ID, processServiceTime);
+        }
+    }
+    else{
+        if(processMemorySize > 2 && processMemorySize < 5){
+            fourGB.push(temp);
+            processes.pop();
+        }
+        else{
+            eightGB.push(temp);
+            processes.pop();
+        }
+    }
+}
+````
+The processor checks if it is full, if it isn't it will get the memory size of the process in the front of the queue. It will then check if the process meets the memory constrains of the processor. If it doesn't it will assign it to either the fourGB queue or eightGB queue depending on its memory constrains. If the process does meet the processors memory constraints it will get the process service time and ID. It will also insert some information about the process to be used later when we output the results. It then pops the process from the processes queue, signal that the processor is full and then assign that process to the processor, using the correct parameters. Speed is set to 0 initially so the process won't run until execution of all processes continues in the initial if statement checking if all processors are full.
 
 **struct.h**
 ---
