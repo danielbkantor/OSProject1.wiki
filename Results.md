@@ -10,12 +10,11 @@ Average Wait Time: 1,950,949,375,152 cycles
 
 ![FIFOScenario1](https://user-images.githubusercontent.com/9440176/97818252-8304a780-1c6f-11eb-95ac-b843d98e6635.png)
 
+As you can see in this graph, the processes are ordered from smallest process ID(first generated) until largest process ID(last generated), functioning exactly how FIFO should work. The service time's are all random, with no order among each process as FIFO has no sorting for process times. 
 
+![FIFOScenario1Mem](https://user-images.githubusercontent.com/9440176/97819261-6a978b80-1c75-11eb-87ea-0b8515e18b5a.png)
 
-
-Individual Process Stats:
-* Service Time
-* Memory Requirements
+This graph shows the memory requirements that each process had in the order they were executed. These memory requirements were also randomly generated and were not sorted and that is why there is no order of memory requirements shown on the graph. 
 
 Seed Value: 1
 
