@@ -59,12 +59,6 @@ Average Turnaround Time:
 
 Average Wait Time:
 
-Process Ordering:
-
-Individual Process Stats:
-* Service Time
-* Memory Requirements
-
 Seed Value: 1
 
 
@@ -76,7 +70,6 @@ Average Turnaround Time:
 
 Average Wait Time:
 
-Process Ordering:
 
 Seed Value: 1
 
