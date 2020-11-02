@@ -1,3 +1,21 @@
+![FIFOScenario1](https://user-images.githubusercontent.com/9440176/97818252-8304a780-1c6f-11eb-95ac-b843d98e6635.png)
+
+This our graph showing the service times versus execution order for FIFO Scenario 1, 3 & 4. As you can see in this graph, the processes are ordered from smallest process ID(first generated) until largest process ID(last generated), functioning exactly how FIFO should work. The service time's are all random, with no order among each process as FIFO has no sorting for process times. 
+
+
+![FIFOScenario1Mem](https://user-images.githubusercontent.com/9440176/97819261-6a978b80-1c75-11eb-87ea-0b8515e18b5a.png)
+
+This graph shows the memory requirements that each process had for FIFO Scenario 1, 3 & 4 in the order they were executed. These memory requirements were also randomly generated and were not sorted and that is why there is no order of memory requirements shown on the graph. 
+
+![SJFScen1](https://user-images.githubusercontent.com/9440176/97820727-7dae5980-1c7d-11eb-9e71-a1e61d277931.png)
+
+This is the graph that shows service time vs execution order for SJF Scenario 1, 3 & 4. It functions exactly like expected. Ordering of the process execution is not done by ID number, it is done by the order from smallest to largest service time. This is why the line of the graph appears somewhat linear, not a random mess like the same graph done for FIFO Scenario 1
+
+![Picture4](https://user-images.githubusercontent.com/9440176/97823377-cc142600-1c86-11eb-9b0b-09c335f2e51c.png)
+
+This graph shows the memory requirements that each process had for SJF Scenarios 1, 3 & 4 in the order they were executed. These memory requirements were also randomly generated and were not sorted and that is why there is no order of memory requirements shown on the graph. 
+
+
 Scenario 1 
 ---
 **FIFO**
@@ -8,13 +26,10 @@ Average Turnaround Time: 2,429,409,088,634 cycles
 
 Average Wait Time: 1,950,949,375,152 cycles
 
-![FIFOScenario1](https://user-images.githubusercontent.com/9440176/97818252-8304a780-1c6f-11eb-95ac-b843d98e6635.png)
+Average Service Time:
 
-As you can see in this graph, the processes are ordered from smallest process ID(first generated) until largest process ID(last generated), functioning exactly how FIFO should work. The service time's are all random, with no order among each process as FIFO has no sorting for process times. 
+Average Memory Requirements:
 
-![FIFOScenario1Mem](https://user-images.githubusercontent.com/9440176/97819261-6a978b80-1c75-11eb-87ea-0b8515e18b5a.png)
-
-This graph shows the memory requirements that each process had in the order they were executed. These memory requirements were also randomly generated and were not sorted and that is why there is no order of memory requirements shown on the graph. 
 
 Seed Value: 1
 
@@ -26,13 +41,13 @@ Average Turnaround Time: 1,854,588,129,908
 
 Average Wait Time: 1,376,128,416,426 cycles
 
-![SJFScen1](https://user-images.githubusercontent.com/9440176/97820727-7dae5980-1c7d-11eb-9e71-a1e61d277931.png)
+Average Service Time:
 
-
+Average Memory Requirements:
 
 Seed Value: 1
 
-Interesting to Note: As we predicted, SJF has a a lower total turnaround time. SJF ran 78,518,562,666 cycles faster when compared to FIFO. This also applies to average turnaround time and average wait time with SJF also being quicker on those metrics. 
+**Interesting to Note:** As we predicted, SJF has a a lower total turnaround time. SJF ran 78,518,562,666 cycles faster when compared to FIFO. This also applies to average turnaround time and average wait time with SJF also being quicker on those metrics. 
 
 Scenario 2
 ---
@@ -50,7 +65,7 @@ Individual Process Stats:
 * Service Time
 * Memory Requirements
 
-Seed Value:
+Seed Value: 1
 
 
 **SJF**
@@ -63,11 +78,7 @@ Average Wait Time:
 
 Process Ordering:
 
-Individual Process Stats:
-* Service Time
-* Memory Requirements
-
-Seed Value:
+Seed Value: 1
 
 Scenario 3
 ---
@@ -79,13 +90,11 @@ Average Turnaround Time: 2,584,159,582,126 cycles
 
 Average Wait Time: 2,105,699,868,643 cycles
 
-Process Ordering:
+Average Service Time:
 
-Individual Process Stats:
-* Service Time
-* Memory Requirements
+Average Memory Requirements:
 
-Seed Value:
+Seed Value: 1
 
 **SJF**
 
@@ -95,13 +104,11 @@ Average Turnaround Time: 2,004,468,997,732 cycles
 
 Average Wait Time: 1,526,009,284,250 cycles
 
-Process Ordering:
+Average Service Time:
 
-Individual Process Stats:
-* Service Time
-* Memory Requirements
+Average Memory Requirements:
 
-Seed Value:
+Seed Value: 1
 
 Scenario 4
 ---
@@ -115,11 +122,11 @@ Average Wait Time:
 
 Process Ordering:
 
-Individual Process Stats:
-* Service Time
-* Memory Requirements
+Average Service Time:
 
-Seed Value:
+Average Memory Requirements:
+
+Seed Value: 1
 
 **SJF**
 
@@ -131,8 +138,8 @@ Average Wait Time:
 
 Process Ordering:
 
-Individual Process Stats:
-* Service Time
-* Memory Requirements
+Average Service Time:
 
-Seed Value:
+Average Memory Requirements:
+
+Seed Value: 1
