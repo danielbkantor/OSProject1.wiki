@@ -6,6 +6,12 @@ This is the file that is responsible for setting up the menus for users to choos
 ---
 These two .cpp files are very similar in functionality, with the only major difference being that FIFO.cpp uses queues to schedule its processes on the processors while SJF.cpp uses a priority queue to schedule its processes. A priority queue is used for SJF in order to order the processes from smallest to largest service times. 
 
+Both files begin with a while loop checking of any of our three queues are empty. If they are not empty the program will proceed. They then check if all of the processors are full running a process. If they are then those processes continue running until one of them finishes. Once one of these processes finishes it will signal that is done and open that processor up for use. All other processes will halt execution and the program will go on to putting a new process on that open processor. This is done by checking which processor is flagged as open. Especially for scenario 2, once a processor is found to be open it will check if its memory constraints are able to put the process on the processor of if the process is too large. If the process is too large it will either be put on the 4GB queue or the 8GB queue to be run on the processor that fits its memory constraint. If the process is found to be the correct size all of its data will be put into variables that are put into a function call to load the process on that processor. It will also send a signal that the process is now full. For scenario 2 processors 3 & 4 draw processes from two queues. If there is a process waiting in either its 4GB queue for processor 3 or 8GB queue for processor 4, it will first draw processes from that processor before attempting to draw a process from the process queue. 
+
+Once all the queues are empty there is still a possibility that there are processes remaining that haven't finished executing yet. So at the bottom of each file we have a while loop, checking the remaining service time of each process on the processor and those processes will run until completion when at that point they will flag that they are completed. 
+
+Once all processes are completed, all the processes have been scheduled and completed and the program will output the results of that algorithm.
+
 **struct.h**
 ---
 This is where all the structs used in this project are defined. Structs are a way of storing multiple variables in a single block of memory. We use structs in order to store in 3 different situations throughout our project
