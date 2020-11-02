@@ -72,3 +72,6 @@ data processor#(long speed, long sTime, int processID, long serviceTime){
 ````
 The processor would receive the speed it was supposed to function at, how much service time it had remaining, the ID of the process it was running and the original service time that the process began with. It would then check if the remaining cycles on the process was greater then the amount of the cycles per second the processor runs at. If the remaining cycles was greater it would subtract the amount of the cycles per second the processor ran at and then returned that value so it could be run again. If the remaining cycles was less than the cycles per second the processor runs at then the process would be over after its execution so it would return 0 cycles remaining to where it was called. 
 
+![OS Data Flow](https://user-images.githubusercontent.com/9440176/97828759-0933e480-1c96-11eb-98b5-0994ac9b45b1.png)
+This is an overall Data Flow diagram of how our program works
+
