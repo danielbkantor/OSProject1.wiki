@@ -46,7 +46,7 @@ struct priorityNode{
     }
 };
 ````
-This struct is used to be in stored in the priority queue that we use for the SJF scheduling algorithm. It stores the randomly generated service times and memory sizes of the processes as well as the process ID's. There is also a bool operator pat of the struct that 
+This struct is used to be in stored in the priority queue that we use for the SJF scheduling algorithm. It stores the randomly generated service times and memory sizes of the processes as well as the process ID's. There is also a bool operator pat of the struct that is used to compare the service times in order to order the priority queue from smallest to largest service time. 
 
 
 
