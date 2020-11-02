@@ -53,6 +53,8 @@ As we predicted, SJF has a a lower total turnaround time. SJF ran 78,518,562,666
 
 Scenario 2
 ---
+**Unfortunately, we were unable to get Scenario 2 to function properly to get result. It seemingly would get stuck in a loop somewhere and would crash. We could not find the source of this issue in time for the project to be submitted**
+
 **FIFO**
 
 Total Turnaround Time:
