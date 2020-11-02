@@ -122,4 +122,5 @@ Average Wait Time: 1,376,128,416,426 cycles
 Seed Value: 1
 
 **Interesting to Note**
+
 This scenario, for both algorithms work functionality exactly the same as using FIFO on scenario 1. This is because we are unable to sort the processes and have to schedule them as they arrive. Since neither of our algorithms are preemptive this results in both algorithms producing a FIFO result where you schedule processes as they were generated from process 1 until process 40.
