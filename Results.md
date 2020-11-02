@@ -26,11 +26,9 @@ Average Turnaround Time: 1,854,588,129,908
 
 Average Wait Time: 1,376,128,416,426 cycles
 
-Process Ordering: 28,20,31,6,14,1,32,29,18,30,38,11,9,13,3,8,2,12,4,10,23,22,17,27,37,5,40,24,39,15,36,35,7,16,26,25,21,19,33,34
+![SJFScen1](https://user-images.githubusercontent.com/9440176/97820727-7dae5980-1c7d-11eb-9e71-a1e61d277931.png)
 
-Individual Process Stats:
-* Service Time
-* Memory Requirements
+
 
 Seed Value: 1
 
