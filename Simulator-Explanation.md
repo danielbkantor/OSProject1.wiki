@@ -52,4 +52,17 @@ This struct is used to be in stored in the priority queue that we use for the SJ
 
 **processor(1,2,3,4).cpp**
 ---
+All of our processors functioned exactly the same.
+````
+data processor#(long speed, long sTime, int processID, long serviceTime){
+    if(sTime > speed * 1000000000){
+        sTime = sTime - (speed * 1000000000);
+        return data(speed, sTime, processID,  serviceTime);     
+    }
+    else{    
+        return data(speed, 0, processID, serviceTime);
+    }
+}
+````
+The processor would receive the speed it was supposed to function at, how much service time it had remaining, the ID of the process it was running and the original service time that the process began with. It would then check if the remaining cycles on the process was greater then the amount of the cycles per second the processor runs at. If the remaining cycles was greater it would subtract the amount of the cycles per second the processor ran at and then returned that value so it could be run again. If the remaining cycles was less than the cycles per second the processor runs at then the process would be over after its execution so it would return 0 cycles remaining to where it was called. 
 
