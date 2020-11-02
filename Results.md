@@ -34,6 +34,7 @@ Individual Process Stats:
 
 Seed Value: 1
 
+Interesting to Note: As we predicted, SJF has a a lower total turnaround time. SJF ran 78,518,562,666 cycles faster when compared to FIFO. This also applies to average turnaround time and average wait time with SJF also being quicker on those metrics. 
 
 Scenario 2
 ---
@@ -74,11 +75,11 @@ Scenario 3
 ---
 **FIFO**
 
-Total Turnaround Time:
+Total Turnaround Time: 6,918,181,054,483 cycles
 
-Average Turnaround Time:
+Average Turnaround Time: 2,584,159,582,126 cycles
 
-Average Wait Time:
+Average Wait Time: 2,105,699,868,643 cycles
 
 Process Ordering:
 
@@ -90,11 +91,11 @@ Seed Value:
 
 **SJF**
 
-Total Turnaround Time:
+Total Turnaround Time: 7,172,943,895,573 cycles
 
-Average Turnaround Time:
+Average Turnaround Time: 2,004,468,997,732 cycles
 
-Average Wait Time:
+Average Wait Time: 1,526,009,284,250 cycles
 
 Process Ordering:
 
