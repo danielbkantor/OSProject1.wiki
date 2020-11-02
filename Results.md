@@ -113,11 +113,11 @@ Seed Value: 1
 
 **SJF**
 
-Total Turnaround Time:  4,883,973,080,727 cycles
+Total Turnaround Time:  4,972,388,539,287 cycles
 
-Average Turnaround Time: 1,854,588,129,908
+Average Turnaround Time: 2,429,409,088,634
 
-Average Wait Time: 1,376,128,416,426 cycles
+Average Wait Time: 1,950,949,375,152 cycles
 
 Seed Value: 1
 
